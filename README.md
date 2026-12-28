@@ -1,62 +1,55 @@
-<div align="center">
+<p align="center">
+  <img src="https://github.com/Sri-teja1/Sri-teja1/raw/refs/heads/main/hero-ai.svg" width="100%" alt="Sri Teja Kale — Software Engineering, cloud systems and applied AI. Building intelligent software."/>
+</p>
 
-<img src="https://github.com/Sri-teja1/Sri-teja1/raw/refs/heads/main/banner.svg" alt="Sri Teja Kale — Software Engineer, backend systems, cloud-native systems and applied AI" width="100%"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sritejakale/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://sri-teja1.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://github.com/Sri-teja1?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0E7490?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"/></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sritejakale/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://sri-teja1.github.io/portfolio/)
-[![Projects](https://img.shields.io/badge/Projects-View-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sri-teja1?tab=repositories)
+I'm **Sri Teja Kale**, a software engineer at Blue Horse Digital and an M.S. in Computer Science graduate from George Mason University. I build reliable backend and cloud-native services, with a growing focus on applied AI and machine learning projects.
 
-</div>
+## Featured projects
 
-## About me
+<p align="center">
+  <a href="https://github.com/Sri-teja1/devicemesh-platform"><img src="https://github.com/Sri-teja1/Sri-teja1/raw/refs/heads/main/devicemesh-preview.svg" alt="DeviceMesh Platform — IoT fleet registry and telemetry API, Java, Spring Boot, Kubernetes" width="48%"/></a> &nbsp;&nbsp;
+  <a href="https://github.com/Sri-teja1/portfolio"><img src="https://github.com/Sri-teja1/Sri-teja1/raw/refs/heads/main/portfolio-preview.svg" alt="Developer Portfolio — Responsive engineering portfolio, HTML, CSS, JavaScript" width="48%"/></a>
+</p>
 
-I'm **Sri Teja Kale**, a software engineer at Blue Horse Digital and an M.S. in Computer Science graduate from George Mason University. My work focuses on building reliable backend services, distributed applications, and cloud-native software. I'm also developing personal AI and machine learning projects that bring intelligent capabilities into real applications.
+<p align="center">
+  <a href="https://github.com/Sri-teja1/devicemesh-platform#architecture">DeviceMesh architecture</a> &nbsp;·&nbsp; <a href="https://sri-teja1.github.io/portfolio/">Portfolio live demo</a>
+</p>
 
-| **Backend engineering** | **Cloud & platform** | **Applied AI** |
-| :--- | :--- | :--- |
-| REST APIs, service design, Java and Spring Boot | AWS, containerization, Kubernetes and CI/CD | Personal AI/ML projects and experimentation |
+## Engineering toolkit
 
-## Selected projects
+**Languages**  
+![Java](https://img.shields.io/badge/Java-1A1B2E?style=flat-square&logo=openjdk&logoColor=A78BFA)
+![Python](https://img.shields.io/badge/Python-1A1B2E?style=flat-square&logo=python&logoColor=67E8F9)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A1B2E?style=flat-square&logo=javascript&logoColor=EAD37A)
+![SQL](https://img.shields.io/badge/SQL-1A1B2E?style=flat-square&logo=postgresql&logoColor=A78BFA)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Sri-teja1/devicemesh-platform">DeviceMesh Platform</a></h3>
-<p><strong>Distributed Systems · Cloud-Native</strong></p>
-<p>Device fleet registry and telemetry ingestion API with health checks, metrics, retries and Kubernetes deployment.</p>
-<p><code>Java 17</code> <code>Spring Boot</code> <code>Docker</code> <code>Kubernetes</code></p>
-<p><a href="https://github.com/Sri-teja1/devicemesh-platform#architecture">Explore architecture</a> · <a href="https://github.com/Sri-teja1/devicemesh-platform">View code</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Sri-teja1/portfolio">Developer Portfolio</a></h3>
-<p><strong>Frontend · Web Development</strong></p>
-<p>A responsive portfolio presenting professional experience, engineering projects, technical skills, education and contact information.</p>
-<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-<p><a href="https://sri-teja1.github.io/portfolio/">Live demo</a> · <a href="https://github.com/Sri-teja1/portfolio">View repository</a></p>
-</td>
-</tr>
-</table>
+**Backend & frontend**  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-1A1B2E?style=flat-square&logo=springboot&logoColor=A3E635)
+![REST APIs](https://img.shields.io/badge/REST_APIs-1A1B2E?style=flat-square)
+![Kafka](https://img.shields.io/badge/Kafka-1A1B2E?style=flat-square&logo=apachekafka&logoColor=white)
+![React](https://img.shields.io/badge/React-1A1B2E?style=flat-square&logo=react&logoColor=67E8F9)
 
-## Technical toolkit
+**Cloud & reliability**  
+![AWS](https://img.shields.io/badge/AWS-1A1B2E?style=flat-square&logo=amazonwebservices&logoColor=FBBF24)
+![Docker](https://img.shields.io/badge/Docker-1A1B2E?style=flat-square&logo=docker&logoColor=67E8F9)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1A1B2E?style=flat-square&logo=kubernetes&logoColor=A78BFA)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1A1B2E?style=flat-square&logo=githubactions&logoColor=67E8F9)
+![Prometheus](https://img.shields.io/badge/Prometheus-1A1B2E?style=flat-square&logo=prometheus&logoColor=F97316)
 
-| Focus | Technologies |
-| --- | --- |
-| Languages | Java · Python · JavaScript · SQL |
-| Backend | Spring Boot · REST APIs · Spring Data JPA · Kafka |
-| Frontend | React · HTML · CSS |
-| Cloud & DevOps | AWS · Docker · Kubernetes · GitHub Actions |
-| Testing & observability | JUnit · Mockito · Micrometer · Prometheus |
+## Current focus
 
-## Currently exploring
-
-- Building practical AI applications and developing machine learning projects.
-- Designing resilient services with clear interfaces and maintainable code.
-- Improving testing, observability and deployment workflows.
+- Building personal AI and machine learning applications.
+- Designing scalable backend services with well-defined APIs and observability.
+- Developing maintainable software with automated tests and CI/CD.
 
 ---
 
-<div align="center">
-
-**Let's connect** · [LinkedIn](https://www.linkedin.com/in/sritejakale/) · [Explore my repositories](https://github.com/Sri-teja1?tab=repositories)
-
-</div>
+<p align="center">
+  <strong>Let's connect.</strong> <a href="https://www.linkedin.com/in/sritejakale/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://sri-teja1.github.io/portfolio/">Portfolio</a>
+</p>
