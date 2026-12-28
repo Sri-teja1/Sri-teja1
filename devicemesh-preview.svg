@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-labelledby="title">
+<title id="title">DeviceMesh Platform — IoT fleet registry &amp; telemetry API Containerized and observable.</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0E1020"/><stop offset="1" stop-color="#17162B"/></linearGradient>
+<radialGradient id="sheen" cx="85%" cy="20%" r="85%"><stop stop-color="#B8A1FF" stop-opacity=".19"/><stop offset="1" stop-color="#B8A1FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="598" height="248" rx="16" fill="url(#bg)" stroke="#37354A" stroke-width="2"/>
+<rect x="2" y="2" width="596" height="246" rx="16" fill="url(#sheen)"/>
+<rect x="22" y="24" width="4" height="35" rx="2" fill="#B8A1FF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="40" fill="#B8A1FF" font-size="17" font-weight="bold" letter-spacing="1.2">BACKEND / CLOUD</text>
+<text x="38" y="96" fill="#FAFAFF" font-size="37" font-weight="bold" letter-spacing="-1.3">DeviceMesh Platform</text>
+<text x="40" y="132" font-size="21" fill="#C6C9DE">IoT fleet registry &amp; telemetry API</text>
+<text x="40" y="159" font-size="21" fill="#C6C9DE">Containerized and observable.</text>
+<path d="M39 185H561" stroke="#34364D"/>
+<text x="40" y="218" font-size="18" font-family="monospace" fill="#C3B9E9">Java · Spring Boot · Kubernetes</text>
+</g>
+<g transform="translate(477 35)" stroke="#B8A1FF" fill="none" stroke-width="2.4"><path d="M24 22L57 4L91 22L57 40Z M24 22V58L57 76L91 58V22 M57 40V76"/><circle cx="24" cy="22" r="5" fill="#17162B"/><circle cx="91" cy="22" r="5" fill="#17162B"/><circle cx="57" cy="76" r="5" fill="#17162B"/></g>
+</svg>
