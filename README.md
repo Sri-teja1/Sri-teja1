@@ -3,7 +3,7 @@
 <img src="https://github.com/Sri-teja1/Sri-teja1/raw/refs/heads/main/banner.svg" alt="Sri Teja Kale — Software Engineer, backend systems, cloud-native systems and applied AI" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sritejakale/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sri-teja1/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://sri-teja1.github.io/portfolio/)
 [![Projects](https://img.shields.io/badge/Projects-View-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sri-teja1?tab=repositories)
 
 </div>
@@ -32,7 +32,7 @@ I'm **Sri Teja Kale**, a software engineer at Blue Horse Digital and an M.S. in 
 <p><strong>Frontend · Web Development</strong></p>
 <p>A responsive portfolio presenting professional experience, engineering projects, technical skills, education and contact information.</p>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-<p><a href="https://github.com/Sri-teja1/portfolio">View repository</a></p>
+<p><a href="https://sri-teja1.github.io/portfolio/">Live demo</a> · <a href="https://github.com/Sri-teja1/portfolio">View repository</a></p>
 </td>
 </tr>
 </table>
